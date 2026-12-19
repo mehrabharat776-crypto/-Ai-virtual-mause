@@ -30,8 +30,4 @@ Built with Python, OpenCV & MediaPipe.
 5. PyAutoGUI se cursor ko control kiya jata hai
 
 ## 📦 Installation
-
-```bash
-git clone https://github.com/your-username/ai-virtual-mouse.git
-cd ai-virtual-mouse
 pip install -r requirements.txt
